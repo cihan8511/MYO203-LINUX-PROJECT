@@ -2,7 +2,7 @@
 **Cihan Faruk Yilmaz**
 **2620511061**
 ## BTK Akademi Sertifikalar
-1. [Versiyon Kontrolleri: Git ve GitHub](https://www.btkakademi.gov.tr/b5ac39e4-8766-45ad-a81e-741fb6afb26e)
-2. [Kali Linux](https://www.btkakademi.gov.tr/97adea2d-017a-4708-aefb-4523b3c11146)
+1. [Versiyon Kontrolleri: Git ve GitHub](https://www.btkakademi.gov.tr/portal/c/f9f4f70d-9f37-4e93-8ea9-27cd10128966)
+2. [Kali Linux](https://www.btkakademi.gov.tr/portal/c/e81ed16e-bd1a-4811-b589-ee65c24aa025)
 ## Terminal kaydi
 ![gif](tty.gif)
